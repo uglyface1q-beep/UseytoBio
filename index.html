@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bio</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <audio id="gif-audio" src="images/ia-khochu-seichas.mp3"></audio>
+   <header class="header">
+    <div class="header_container">
+        <nav class="header_nav">
+            <img src="images/head.png" alt="">
+            <ul class="header_list">
+                <li class="header_list-item">
+                    <a class="header_list-link active" href="https://www.youtube.com/watch?v=-neko7Bggco">Главная</a>
+                </li>
+                                <li class="header_list-item">
+                    <a class="header_list-link" href="https://www.youtube.com/@UseyCraft">YouTube</a>
+                </li>
+                                <li class="header_list-item">
+                    <a class="header_list-link" href="https://t.me/useytoo">Telegram</a>
+                </li>
+                                <li class="header_list-item">
+                    <a class="header_list-link" href="https://playerok.com/profile/Useyto/products">Playerok</a>
+                </li>
+            </ul>
+            <a class="header_button" href="/"><i>Разработка...</i></a>
+        </nav>
+    </div>
+   </header>
+   <main>
+    <section class="hero">
+<div class="hero_container">
+    <div class="hero_content">
+        <div class="hero_text">
+ <h1 class="hero_title">Я в соцсетях и творчество</h1>
+<p class="hero_desc">Это мои соцсети в которых я публикую свои увлечения и творчество. Все самое интересное происходит в ТГ канале, Заходи!</p>
+        </div>
+        <div class="hero_buttons">
+<a class="hero_button" href="https://vk.ru/useyto1">Написать мне</a>
+</a>
+        </div>
+    </div>
+    <img class="hero_image-hero" src="images/Hero R.png" alt="">
+</div>
+    </section>
+    </section>
+    <section class="features">
+        <div class="features_container">
+            <div class="feature">
+                <img class="feature_image-I-gif" src="images/family-guy-animated-sitcom.gif" alt="Family Guy" onclick="playGifSound()">
+                <div class="feature_content">
+                    <h3 class="feature_title">Small Information</h3>
+                    <p class="feature_desc">
+                         Мне 15 Лет, проявляюю интересы в программировании ( только начал ), хочу попробывать себя в разработке Веб-Сайтов, и этот мой первый!
+                    </p>
+                    <a class="feature_link" href="https://skillbox.ru/media/code/veb-razrabotka-chto-eto-i-kak-zayti-v-professiyu/"> 
+                        Learn More
+                    </a>
+                </div>
+            </div>
+                        <div class="feature">
+                <a href="https://t.me/useytoo"><img class="feature_image-I-png" src="images/mememe.png" alt="telegram info"></a>
+                <div class="feature_content">
+                    <h3 class="feature_title">
+                        Briefly about hobbies
+                    </h3>
+                    <p class="feature_desc">
+                     Увлекаюсь мирмикиперством, делаю видео на <a href="https://www.youtube.com/@UseyCraft" target="_blank" class="desc_link">YouTube</a>, начал вести Telegram-Каналы, окончил школу. Остальное расскажу в моем <a href="https://t.me/useytoo" target="_blank" class="desc_link">ТГК</a>. 
+                    </p>
+                    <a class="feature_link-I" href="https://t.me/useytoo"> 
+                        Learn More
+                    </a>
+                </div>
+            </div>
+        </div> 
+
+    </section>
+    <section class="mini-features">
+        <div class="mini-features_container">
+            <div class="mini-feature">
+                <header class="mini-feature_header">
+                    <img class="mini-feature_image" src="images/game.png" alt="">
+                    <h4 class="mini-feature_title">Game</h4>
+                </header>
+                <p class="mini-feature-desc">Сейчас поигрываю в майнкрафт, в основном на сервер Funtime.</p>
+            </div>
+                      <div class="mini-feature">
+                <header class="mini-feature_header">
+                    <img class="mini-feature_image" src="images/ant.jpg" alt="">
+                    <h4 class="mini-feature_title">Antkeeping</h4>
+                </header>
+                <p class="mini-feature-desc">Держу молодую колонию Camponotus Nicobarensis, так же ко мне едет семья Messor Structor</p>
+            </div>
+                        
+                      <div class="mini-feature">
+                <header class="mini-feature_header">
+                    <img class="mini-feature_image" src="images/youtube.jpg" alt="">
+                    <h4 class="mini-feature_title">YouTube</h4>
+                </header>
+                <p class="mini-feature-desc">Создаю Видео по Майнкрафту на свой ютуб канал <a href="https://www.youtube.com/@UseyCraft" class="useycraft"><b>UseyCraft</b></a><p>
+            </div>
+        </div>
+    </section>
+   </main>
+   <script>
+    function playGifSound() {
+        const audio = document.getElementById('gif-audio');
+        audio.currentTime = 0; // Сбрасывает дорожку на начало при повторном клике
+        audio.play();
+    }
+   </script>
+</body>
+</html>

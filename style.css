@@ -1,0 +1,345 @@
+:root {
+    --dark: #19191B;
+    --grey: #696871;
+    --purple: #5454D4;
+    --orange: #8B0000;
+}
+
+html {
+    scroll-padding: 100px;
+    scroll-behavior: smooth;
+}
+* {
+    margin-block: 0;
+    padding-block: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+}
+
+.header {
+    position: fixed;
+    width: 100%;
+    background: white;
+    z-index: 999;
+    padding-block: 30px ;
+    top: 0;
+    box-sizing: border-box;
+    left: 0;
+    padding-inline: 184px;
+}
+
+[class*="_container"] {
+    max-width: 1069px;
+    margin-inline: auto;
+}
+
+.header_nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header_list {
+display: flex;
+gap: 49px;
+}
+
+ul {
+    list-style: none;
+}
+
+.header_list-link {
+ font-family: "DM Sans", sans-serif;
+ font-weight: 700;
+ font-size: 20px;
+ letter-spacing: -0.47px;
+ color: var(--grey);
+ transition: color 0.5s;
+}
+
+.header_list-link.active {
+    color: var(--dark); 
+    border-bottom: 2px solid var(--purple);
+    padding-bottom: 10px;
+}
+
+.header_list-link:hover {
+    color: var(--dark)
+}
+
+a {
+    text-decoration: none;
+}
+
+.header_button, .hero_button{
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0.53px;
+    color: white;
+    padding: 19px 59px;
+    border-radius: 10px;
+    transition: 0.5s;
+
+}
+main {
+    margin-top: 141px;
+}
+
+.header_button:hover {
+    opacity: 85%;
+    background-color: var(--orange);
+}
+
+.hero {
+    padding-block: 70px;
+}
+
+.hero_container {
+    display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 40px;
+}
+
+.hero_content {
+    max-width: 423px;
+    padding-block: 92px;
+}
+
+.hero_image-hero {
+  max-width: 100%;
+    height: auto;
+    display: block;
+}
+.hero_title {
+    font-weight: 700;
+    font-size: 80px;
+    letter-spacing: -2.5px;
+    line-height: 77px;
+    color: var(--dark);
+}
+
+.hero_desc {
+    font-family: "Mulish", sans-serif;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: -0.63px;
+    color: var(--grey);
+    margin-top: 30px;
+}
+.hero_buttons {
+    margin-top: 50px;
+    display: flex;
+    gap: 40px;
+}
+
+.hero_button {
+    background-color:#7B68EE;
+    font-size: 20px;
+}
+
+.hero_button:hover {
+    background-color: #3b30bd;
+}
+
+.header_button {
+    background: var(--orange);
+}
+
+.hero_scroll-image {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #E7E7E7;
+    border-radius: 200px;
+}
+
+
+
+.features {
+    padding-block: 120px;
+}
+
+.features_container {
+    display: flex;
+    flex-direction: column;
+    gap: 69px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.feature_content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 459px;
+}
+
+.feature_desc {
+    font-family: "Mulish", sans-serif;
+      font-size: 20px;
+    line-height: 30px;
+    letter-spacing: -0.63px;
+    color: var(--grey);
+    margin-top: 30px;
+}
+
+.feature_title {
+    font-weight: 700;
+    font-size: 80px;
+    letter-spacing: -2.5px;
+    line-height: 77px;
+    color: var(--dark);
+}
+
+.feature_link {
+        display: inline-block;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0.53px;
+    color: white;
+    background-color: var(--purple); 
+    padding: 16px 45px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    margin-top: 25px; 
+}
+
+.feature_link:hover {
+    text-decoration: underline;
+    background-color: var(--dark); /* Фон становится глубоким тёмным */
+    color: white; /* Текст перекрашивается в белый */
+    transform: translateY(-2px); /* Кнопка круто приподнимается вверх на 2 пикселя */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); /* Тень становится мягче и объемнее */
+}
+
+.mini-features {
+    padding-block: 32px;
+    margin-bottom: 100px;
+}
+
+.mini-features_container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    width: 100%;
+    gap: 74px;
+
+}
+
+.mini-feature {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+.mini-feature_header {
+     display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.mini-feature_title {
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: -0.75px;
+    line-height: 36px;
+}
+
+.mini-feature_desc {
+    font-family: "Mulish", sans-serif;
+    letter-spacing: -0,5px;
+    line-height: 24px;
+    color: var(--grey);
+}
+
+.mini-feature_image {
+    height: 97px;
+}
+
+body {
+    margin: 0; /* Сброс стандартных отступов браузера */
+    padding-left: 184px; /* Отступ слева */
+    padding-right: 184px; /* Отступ справа */
+}
+
+.desc_link {
+    color: #2F4F4F ; /* Ссылка станет фиолетовой (или поставьте любой свой цвет) */
+    text-decoration: underline; /* Оставит аккуратное подчеркивание */
+    font-weight: 700; /* Сделает слово чуть жирнее, чтобы оно выделялось */
+    transition: color 0.3s;
+}
+
+.feature_link-I {
+    display: inline-block;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0.53px;
+    color: white;
+    background-color: var(--purple); 
+    padding: 16px 45px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    margin-top: 25px; 
+}
+
+.feature_link-I:hover {
+text-decoration: underline;
+    background-color: var(--dark); /* Фон становится глубоким тёмным */
+    color: white; /* Текст перекрашивается в белый */
+    transform: translateY(-2px); /* Кнопка круто приподнимается вверх на 2 пикселя */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); /* Тень становится мягче и объемнее */ }
+
+ .useycraft {
+ color: #2c3e50; /* Задайте нужный вам темный цвет текста */
+  text-decoration: none; /* Убираем стандартное тонкое подчеркивание */
+  border-bottom: 2px solid #2c3e50; /* Красивая толстая линия снизу */
+  padding-bottom: 1px; /* Регулирует отступ линии от текста */
+  transition: all 0.2s ease; 
+  opacity: 1;
+ }
+
+ .useycraft:hover {
+    opacity: 75%;
+ }
+
+ .desc_link:hover {
+    opacity: 75%;
+    transition: all 0.4s;
+ }
+
+ .feature_image-I-gif {
+  flex: 1;
+  max-width: 50%;
+ }
+
+ .feature_image-I-gif {
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+ }
+ .feature_image-I-gif:hover {
+    transform: scale(1.1); /* Слегка увеличивается при наведении */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+ }
+
+.feature_image-I-png {
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.feature_image-I-png:hover {
+    transform: scale(1.07);
+}
